@@ -1,6 +1,6 @@
 ### What can be cached
-- FieldPrefixRegex
-- FieldSuffixRegex
+- FieldPrefixRegex (per fetcher class)
+- FieldSuffixRegex (per fetcher class)
 - Fetcher Ids
 - FetcherId -> Fetcher Mapping
 - Table Ids
