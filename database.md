@@ -1,4 +1,4 @@
-**Person**
+##### **Person**
 relations
 - belongs_to address
 - belongs_to job
@@ -9,7 +9,7 @@ fields
 - last_name
 - date_of_birth
 
-**Address**
+##### **Address**
 relations
 - has_many person
 - has_many job
@@ -19,10 +19,9 @@ fields
 - number
 - postcode
 
-**Job**
+##### **Job**
 relations
 - has_one person
-- belongs_to job
 - belongs_to address
 - belongs_to company
 
@@ -30,14 +29,14 @@ fields
 - name
 - salary
 
-**JobType**
+##### **JobType**
 relations
 - has_many job
 
 fields
 - name
 
-**Company**
+##### **Company**
 relations
 - has_many person
 - has_many job
